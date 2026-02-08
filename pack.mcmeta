@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "atherion_powers",
+        "pack_format": 15,
+        "description": "An addon for palladium and atherion utilities to add powers based on the atherion universe",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

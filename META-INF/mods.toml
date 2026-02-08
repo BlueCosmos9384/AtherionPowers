@@ -1,0 +1,27 @@
+modLoader="lowcodefml"
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atherion_powers"
+version="1.0.0"
+logoFile = "logo.png"
+logoBlur = false
+displayName="Atherion Powers"
+description='''
+An addon for palladium and atherion utilities to add powers based on the atherion universe
+'''
+
+[[dependencies.atherion_powers]]
+modId = "palladium"
+mandatory = true
+versionRange = "[4.4.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+modId = "atherion_utilities"
+mandatory = true
+versionRange = "[1.0.4,)"
+ordering = "NONE"
+side = "BOTH"

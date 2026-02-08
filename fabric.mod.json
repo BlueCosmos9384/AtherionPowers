@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "BlueCosmos9384"
+    ],
+    "environment": "*",
+    "id": "atherion_powers",
+    "version": "1.0.0",
+    "name": "Atherion Powers",
+    "description": "An addon for palladium and atherion utilities to add powers based on the atherion universe",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}
